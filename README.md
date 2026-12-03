@@ -1,2 +1,6 @@
 # Veloura
-Este desarrollo web, contiene el html, css y js de una tienda online de venta de joyeria
+## Nombre: Fabrizzio Israel Moreno Ruiz
+
+Este proyecto es una tienda online de los productos de joyería. 
+
+El desarrollo puede ser utilizado siempre y cuando se cite a el autor.
